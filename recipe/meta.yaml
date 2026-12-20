@@ -3,7 +3,7 @@
 
 package:
   name: r-directpa
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ff1dbd1dafd681c8f68008aef88493845d05aefb9490e0c6796e95cf330acf60
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
